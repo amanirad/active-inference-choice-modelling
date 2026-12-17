@@ -1,0 +1,11 @@
+Domain,Generator,Coefficient,True,Mean,RMSE
+Route,EU,beta,2,1.990,0.110
+Route,IG,beta,2,1.987,0.078
+Route,VR,beta,2,1.977,0.116
+Route,VR,gamma,8,8.016,0.457
+Route,VOI,beta,2,1.985,0.098
+Consumer,EU,beta,2,2.002,0.079
+Consumer,IG,beta,2,1.972,0.079
+Consumer,VR,beta,2,1.996,0.086
+Consumer,VR,gamma,20,20.012,2.129
+Consumer,VOI,beta,2,1.997,0.083

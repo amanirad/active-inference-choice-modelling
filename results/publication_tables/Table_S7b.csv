@@ -1,0 +1,9 @@
+Measure,Generator,EU,IG,IG free,VR,VOI,VOI free
+Mean held-out log loss,EU,0.66499,0.66624,0.66500,0.66499,0.66505,0.66500
+Mean held-out log loss,IG,0.66463,0.66362,0.66365,0.66380,0.66442,0.66424
+Mean held-out log loss,VR,0.66404,0.66322,0.66345,0.66319,0.66386,0.66373
+Mean held-out log loss,VOI,0.66500,0.66600,0.66503,0.66501,0.66497,0.66498
+BIC selection count,EU,48,0,0,0,12,0
+BIC selection count,IG,0,60,0,0,0,0
+BIC selection count,VR,0,31,2,27,0,0
+BIC selection count,VOI,11,0,0,0,49,0

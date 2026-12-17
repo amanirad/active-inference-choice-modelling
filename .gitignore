@@ -1,0 +1,13 @@
+# Local environments and Python caches
+.venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+
+# Original participant records and local run outputs
+Raw_inputs/
+Individual_and_Design/choices/data2.csv
+Individual_and_Design/horizon/raw/
+outputs/
+*_run/
+*.log

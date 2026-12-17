@@ -1,0 +1,14 @@
+table,file,rows,analysis_output
+Table 1,Table_1.csv,4,Individual_and_Design/choices/bandit_scores.csv
+Table 2,Table_2.csv,3,Individual_and_Design/horizon/results/conflict.csv; Individual_and_Design/horizon/results/first_lopo.csv; Individual_and_Design/horizon/results/jackknife.csv
+Table S1,Table_S1.csv,3,Individual_and_Design/regimes.csv
+Table S2,Table_S2.csv,3,Individual_and_Design/bifulco_means.csv
+Table S2a,Table_S2a.csv,6,Aggregate_and_Theory/results/transport_models.csv
+Table S3,Table_S3.csv,2,Individual_and_Design/choices/terminal_inertia.csv
+Table S4,Table_S4.csv,3,Individual_and_Design/horizon/results/horizon_sign_jackknife.csv
+Table S5,Table_S5.csv,3,Aggregate_and_Theory/results/ozone_summary.csv
+Table S6,Table_S6.csv,6,Aggregate_and_Theory/results/recovery.csv
+Table S7a,Table_S7a.csv,8,Synthetic_Designs/results/choice_logloss.csv; Synthetic_Designs/results/model_recovery.csv
+Table S7b,Table_S7b.csv,8,Synthetic_Designs/results/choice_logloss.csv; Synthetic_Designs/results/model_recovery.csv
+Table S8,Table_S8.csv,10,Synthetic_Designs/results/parameter_recovery.csv
+Table S9,Table_S9.csv,3,Synthetic_Designs/results/state_validation.csv

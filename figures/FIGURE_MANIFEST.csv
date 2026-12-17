@@ -1,0 +1,3 @@
+figure,file_stem,source_script,source_files
+1,publication/Main/Figure_1,Individual_and_Design/figures.py,Individual_and_Design/fees.csv
+2,publication/Main/Figure_2,Individual_and_Design/figures.py,Individual_and_Design/choices/trial_uncertainty.csv; Individual_and_Design/horizon/results/coefficients.csv

@@ -1,0 +1,7 @@
+Index beyond intercept,Round 2,Round 10,Loss per offer
+-bc (with or without constant information),.261,.261,.550
+b(V-c),.426,.158,.635
+-bc+eV,.335,.203,.625
+-bc+dt,.480,.060,.461
+b(V-c)+dt,.624,.043,.552
+-bc+eV+dt,.544,.045,.461

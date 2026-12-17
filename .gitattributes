@@ -1,0 +1,8 @@
+# Keep the exact bytes of numerical results and figures on every platform.
+*.csv -text
+*.tab -text
+*.pdf binary
+*.svg -text
+*.png binary
+*.py text eol=lf
+*.md text eol=lf

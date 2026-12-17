@@ -1,0 +1,37 @@
+[
+  {
+    "family": "choices",
+    "file": "data2.csv",
+    "url": "https://raw.githubusercontent.com/sjgershm/exploration/fcdc026528228db61c85e59e2c9fb865db08c699/data2.csv",
+    "sha256": "577ae6c97ba8377006e9e32cad3f590712be04016dfe64b0c696e0e9ab8a46e2",
+    "sha256_lf": "a22fbf4abc59ab858726b10783717e889bfa811ac6c14a162880d14e502c0dee"
+  },
+  {
+    "family": "horizon",
+    "study": "Mizell",
+    "file": "lifespan.csv",
+    "url": "https://osf.io/download/ne56j/",
+    "sha256": "2e79bf4eff3da3abdc054a42155de909be35023590874f8db2179a5340b68284"
+  },
+  {
+    "family": "horizon",
+    "study": "Wang",
+    "file": "wang.csv",
+    "url": "https://raw.githubusercontent.com/wangxsiyu/Paper_PlosCB_2026_RandomDeterministicNoise/3c945430d3885b53a6b86b316a382e21e4ef2b47/data/Imported_EE_blinkCuriosity_2016S.csv",
+    "sha256": "d65bcf57d8f56b200434cb3d9f53cfc16f148c6e086afab07b27cfcb18cb051c"
+  },
+  {
+    "family": "horizon",
+    "study": "Zajkowski",
+    "file": "TMS.tab",
+    "url": "https://dataverse.harvard.edu/api/access/datafile/3012333?format=tab",
+    "sha256": "6c39f7aaf895133f384f5df0d4be71caa820f7a81332b92efc08fce9b0bb65cb"
+  },
+  {
+    "family": "horizon",
+    "study": "Mizell86",
+    "file": "age.csv",
+    "url": "https://osf.io/download/2r5pz/",
+    "sha256": "232bac17a3193026fb4d50b924ce706de7937452fa8720f5709749ab27b5092c"
+  }
+]

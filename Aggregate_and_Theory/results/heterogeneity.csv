@@ -1,0 +1,4 @@
+sample,pi_first,pi_second,pi_0,scaled_gain_or_bound
+type_1,0.9,0.1,0.5,0.5108256237659905
+type_2,0.1,0.9,0.5,0.5108256237659905
+pooled_bound,0.5,0.5,0.5,0.0

@@ -1,0 +1,37 @@
+[
+  {
+    "file": "data2.csv",
+    "status": "verified",
+    "method": "local",
+    "sha256": "577ae6c97ba8377006e9e32cad3f590712be04016dfe64b0c696e0e9ab8a46e2",
+    "bytes": 188408
+  },
+  {
+    "file": "lifespan.csv",
+    "status": "verified",
+    "method": "local",
+    "sha256": "2e79bf4eff3da3abdc054a42155de909be35023590874f8db2179a5340b68284",
+    "bytes": 5563504
+  },
+  {
+    "file": "wang.csv",
+    "status": "verified",
+    "method": "local",
+    "sha256": "d65bcf57d8f56b200434cb3d9f53cfc16f148c6e086afab07b27cfcb18cb051c",
+    "bytes": 10061918
+  },
+  {
+    "file": "TMS.tab",
+    "status": "verified",
+    "method": "local",
+    "sha256": "6c39f7aaf895133f384f5df0d4be71caa820f7a81332b92efc08fce9b0bb65cb",
+    "bytes": 3130764
+  },
+  {
+    "file": "age.csv",
+    "status": "verified",
+    "method": "local",
+    "sha256": "232bac17a3193026fb4d50b924ce706de7937452fa8720f5709749ab27b5092c",
+    "bytes": 4232803
+  }
+]

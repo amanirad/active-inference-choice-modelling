@@ -1,0 +1,397 @@
+location,item,actual,reported,decimal_places,status
+Main Table 1 M,1,0.3979072027370827,0.39791,5,PASS
+Main Table 1 M,2,0.3904608343477188,0.39046,5,PASS
+Main Table 1 M,3,0.3907291962533385,0.39073,5,PASS
+Main Table 1 M,4,0.3895148867711221,0.38951,5,PASS
+Main Table 1 M,5,0.3793186429009243,0.37932,5,PASS
+Main Table 1 A,1,0.3984518307547053,0.39845,5,PASS
+Main Table 1 A,2,0.3884194621503787,0.38842,5,PASS
+Main Table 1 A,3,0.3886409942191863,0.38864,5,PASS
+Main Table 1 A,4,0.3873387961725831,0.38734,5,PASS
+Main Table 1 A,5,0.3766748346650543,0.37667,5,PASS
+Main Table 1 B,1,0.3714513258499757,0.37145,5,PASS
+Main Table 1 B,2,0.3715034226726773,0.3715,5,PASS
+Main Table 1 B,3,0.3709438199813137,0.37094,5,PASS
+Main Table 1 B,4,0.3711801492065313,0.37118,5,PASS
+Main Table 1 B,5,0.3668092329372591,0.36681,5,PASS
+Main Table 1 C,1,0.3411888774349261,0.34119,5,PASS
+Main Table 1 C,2,0.3411888774349261,0.34119,5,PASS
+Main Table 1 C,3,0.3411888774349261,0.34119,5,PASS
+Main Table 1 C,4,0.3411888774349261,0.34119,5,PASS
+Main Table 1 C,5,0.3411888774349261,0.34119,5,PASS
+Section 4 worked fee,1,0.1887218755408671,0.189,3,PASS
+Section 4 worked fee,2,0.3991239633071438,0.399,3,PASS
+Section 4 worked fee,3,0.5,0.5,3,PASS
+Section 4 worked fee,4,0.2856115848369545,0.286,3,PASS
+Section 4 worked fee,5,0.1588691048809152,0.159,3,PASS
+Section 4 worked fee,6,0.0152671538803744,0.015,3,PASS
+Section 4 worked fee,7,0.6970592839654074,0.697,3,PASS
+Section 4 worked fee,8,0.4317935341534407,0.432,3,PASS
+Table S1 alike,1,0.125,0.125,5,PASS
+Table S1 alike,2,0.53125,0.53125,5,PASS
+Table S1 alike,3,0.5625,0.5625,5,PASS
+Table S1 M2 losses,1,2.084750886579692,2.0848,4,PASS
+Table S1 M2 losses,2,1.553921050419177,1.5539,4,PASS
+Table S1 M2 losses,3,1.610622510429771,1.6106,4,PASS
+Table S1 M3 losses,1,2.090060231479548,2.0901,4,PASS
+Table S1 M3 losses,2,1.60801901440079,1.608,4,PASS
+Table S1 M3 losses,3,1.5472685872878702,1.5473,4,PASS
+Table S2 losses,1,0.9677099997730508,0.9677,4,PASS
+Table S2 losses,2,0.9473052670590438,0.9473,4,PASS
+Table S2 losses,3,0.9411749698184816,0.9412,4,PASS
+Table S2 MAE,1,8.629876543209875,8.63,2,PASS
+Table S2 MAE,2,6.8290740740740725,6.83,2,PASS
+Table S2 MAE,3,6.405555555555553,6.41,2,PASS
+Table S2a all columns,1,0.2606059555845971,0.261,3,PASS
+Table S2a all columns,2,0.2606059555845971,0.261,3,PASS
+Table S2a all columns,3,0.5498300286299608,0.55,3,PASS
+Table S2a all columns,4,0.425913353175902,0.426,3,PASS
+Table S2a all columns,5,0.1580259602155505,0.158,3,PASS
+Table S2a all columns,6,0.6347405546497414,0.635,3,PASS
+Table S2a all columns,7,0.3352474040445731,0.335,3,PASS
+Table S2a all columns,8,0.2030900604927895,0.203,3,PASS
+Table S2a all columns,9,0.6245155420313367,0.625,3,PASS
+Table S2a all columns,10,0.4795909499000227,0.48,3,PASS
+Table S2a all columns,11,0.0596204246851516,0.06,3,PASS
+Table S2a all columns,12,0.461381452116348,0.461,3,PASS
+Table S2a all columns,13,0.6240513764239366,0.624,3,PASS
+Table S2a all columns,14,0.0425187590119132,0.043,3,PASS
+Table S2a all columns,15,0.5522876292492682,0.552,3,PASS
+Table S2a all columns,16,0.5440923871503346,0.544,3,PASS
+Table S2a all columns,17,0.0452196429242292,0.045,3,PASS
+Table S2a all columns,18,0.4605808022979085,0.461,3,PASS
+S3.1 trend sensitivity,1,0.461381452116348,0.46138,5,PASS
+S3.1 trend sensitivity,2,0.4605808022979085,0.46058,5,PASS
+S3.1 secondary-price sensitivity,1,0.4756481882841347,0.47565,5,PASS
+S3.1 secondary-price sensitivity,2,0.4800311139127416,0.48003,5,PASS
+S3.2 reward loss,1,2.5267627966395443,2.52676,5,PASS
+S3.2 fitted variance and loss,1,66.56035835219566,66.56036,5,PASS
+S3.2 fitted variance and loss,2,1.0933707403895159,1.09337,5,PASS
+S3.2 fitted variance and loss,3,1.9821318261269099,1.98213,5,PASS
+S3.2 fitted variance and loss,4,0.34277372458001937,0.34277,5,PASS
+S3.2 fitted variance and loss,5,0.34277372458001937,0.34277,5,PASS
+S3.3 RL means,1,0.34667307267496794,0.34667,5,PASS
+S3.3 RL means,2,0.3661973913736162,0.3662,5,PASS
+S3.3 RL means,3,0.38798469505896055,0.38798,5,PASS
+S3.3 recovery counts,1,560.0,560.0,0,PASS
+S3.3 recovery counts,2,593.0,593.0,0,PASS
+S3.4 personal loss,1,0.3093405737466532,0.30934,5,PASS
+S3.4 personal loss,2,0.3098676313169672,0.30987,5,PASS
+S3.4 personal counts,1,17.0,17.0,0,PASS
+S3.4 personal counts,2,17.0,17.0,0,PASS
+S3.4 personal counts,3,10.0,10.0,0,PASS
+S3.4 gradient rows,1,270.0,270.0,0,PASS
+Table S3,1,0.2137719985,0.21377,5,PASS
+Table S3,2,0.266219677,0.26622,5,PASS
+Table S3,3,0.266219677,0.26622,5,PASS
+Table S3,4,0.2766216265,0.27662,5,PASS
+Table S3,5,0.0104019495,0.0104,5,PASS
+Table S3,6,0.0037112744,0.00371,5,PASS
+Table S3,7,0.1887241615,0.18872,5,PASS
+Table S3,8,0.2449600237,0.24496,5,PASS
+Table S3,9,0.2538764498,0.25388,5,PASS
+Table S3,10,0.2550081986,0.25501,5,PASS
+Table S3,11,0.0011317488,0.00113,5,PASS
+Table S3,12,0.0019322948,0.00193,5,PASS
+S4.1 transfer support,1,799.0,799.0,0,PASS
+S4.1 transfer support,2,81.0,81.0,0,PASS
+S4.1 excess loss,1,0.0027019317997277,0.0027,5,PASS
+S4.1 excess loss,2,0.0863564451735303,0.08636,5,PASS
+S4.1 backward induction,1,0.3977840189508309,0.39778,5,PASS
+S4.1 backward induction,2,0.3727285795792114,0.37273,5,PASS
+S4.1 backward induction,3,0.2989398085206677,0.29894,5,PASS
+S4.1 backward induction,4,0.3054177100241526,0.30542,5,PASS
+S4.1 bootstrap,1,7.304984227790173,7.3,2,PASS
+S4.1 bootstrap,2,-2.6158385168255243,-2.62,2,PASS
+S4.1 bootstrap,3,13.87884374196992,13.88,2,PASS
+S4.1 bootstrap,4,2.813553957468168,2.81,2,PASS
+S4.1 bootstrap,5,-4.792738607540736,-4.79,2,PASS
+S4.1 bootstrap,6,9.818416724729657,9.82,2,PASS
+Table S4 sign gains,1,0.0296911762349382,0.02969,5,PASS
+Table S4 sign gains,2,0.0,0.0,5,PASS
+Table S4 sign gains,3,-0.0009253260766424,-0.00093,5,PASS
+Table S4 sign gains,4,0.0,0.0,5,PASS
+Table S4 sign gains,5,0.0059449270115565,0.00594,5,PASS
+Table S4 sign gains,6,0.0,0.0,5,PASS
+Table S4 sign gains,7,-0.0001707813510535,-0.00017,5,PASS
+Table S4 sign gains,8,-0.0001707813510535,-0.00017,5,PASS
+Table S4 sign gains,9,0.0018450971561012,0.00185,5,PASS
+Table S4 sign gains,10,0.0,0.0,5,PASS
+Table S4 sign gains,11,-0.0017712342654839,-0.00177,5,PASS
+Table S4 sign gains,12,-0.001201075785607,-0.0012,5,PASS
+S4.3 reward scale,1,6.104706626300528,6.1,2,PASS
+S4.3 reward scale,2,1.254664640782834,1.25,2,PASS
+S4.3 reward scale,3,7.252859111818523,7.25,2,PASS
+S4.3 reward scale,4,1.6990543262339577,1.7,2,PASS
+S4.3 reward scale,5,2.946368951571192,2.95,2,PASS
+S4.3 reward scale,6,1.4067338221578989,1.41,2,PASS
+S5.1 lottery prices,1,0.3814645163478203,0.381,3,PASS
+S5.1 lottery prices,2,0.5125164199671192,0.513,3,PASS
+S5.1 accuracy extrapolation,1,0.5376784387471815,0.538,3,PASS
+S5.1 accuracy extrapolation,2,0.69,0.69,3,PASS
+S5.1 accuracy extrapolation,3,0.5987019915950339,0.599,3,PASS
+S5.2 Ziano,1,0.3438048224803993,0.344,3,PASS
+S5.2 Ziano,2,0.436241610738255,0.436,3,PASS
+S5.2 Ziano,3,0.3899546226068571,0.39,3,PASS
+S5.2 Ziano,4,-0.0134285071516014,-0.013,3,PASS
+S5.2 Ziano,5,0.7933377523653157,0.793,3,PASS
+Table S5 information,1,0.0,0.0,4,PASS
+Table S5 information,2,0.0,0.0,4,PASS
+Table S5 information,3,0.0691430025927419,0.0691,4,PASS
+Table S5 information,4,0.0362677524249192,0.0363,4,PASS
+Table S5 information,5,0.0708849585706638,0.0709,4,PASS
+Table S5 information,6,0.0887126777520188,0.0887,4,PASS
+Table S5 losses,1,0.7007856405196862,0.701,3,PASS
+Table S5 losses,2,0.6387574732000548,0.639,3,PASS
+Table S5 losses,3,0.6595975517672708,0.66,3,PASS
+S5.3 monthly changes,1,-0.006424103217083,-0.0064,4,PASS
+S5.3 monthly changes,2,0.0424633951547634,0.0425,4,PASS
+Table S6 single diagonal,1,33.67860494571161,33.7,1,PASS
+Table S6 single diagonal,2,70.81095729854552,70.8,1,PASS
+Table S6 single diagonal,3,95.05436339660942,95.1,1,PASS
+Table S6 single diagonal,4,33.67860494571161,33.7,1,PASS
+Table S6 single diagonal,5,91.31282699600644,91.3,1,PASS
+Table S6 single diagonal,6,91.10563979491269,91.1,1,PASS
+Table S6 paired matrix,1,71.91757099608711,71.9,1,PASS
+Table S6 paired matrix,2,23.27289266253746,23.3,1,PASS
+Table S6 paired matrix,3,0.0002579717492971393,0.0,1,PASS
+Table S6 paired matrix,4,4.80336950143498,4.8,1,PASS
+Table S6 paired matrix,5,0.005908868190740397,0.0,1,PASS
+Table S6 paired matrix,6,4.708938371003299e-13,0.0,1,PASS
+Table S6 paired matrix,7,27.6892537166791,27.7,1,PASS
+Table S6 paired matrix,8,58.72760195237085,58.7,1,PASS
+Table S6 paired matrix,9,0.0010257844925720024,0.0,1,PASS
+Table S6 paired matrix,10,13.20365585199618,13.2,1,PASS
+Table S6 paired matrix,11,0.37846269163675,0.4,1,PASS
+Table S6 paired matrix,12,2.824568296706127e-09,0.0,1,PASS
+Table S6 paired matrix,13,1.2824855729850125e-05,0.0,1,PASS
+Table S6 paired matrix,14,2.470308903772503e-06,0.0,1,PASS
+Table S6 paired matrix,15,98.40902227402758,98.4,1,PASS
+Table S6 paired matrix,16,1.58504054366321,1.6,1,PASS
+Table S6 paired matrix,17,0.0059191586404356835,0.0,1,PASS
+Table S6 paired matrix,18,2.7285034983352527e-06,0.0,1,PASS
+Table S6 paired matrix,19,3.4806821965506503,3.5,1,PASS
+Table S6 paired matrix,20,11.02099987879112,11.0,1,PASS
+Table S6 paired matrix,21,1.6802997903752102,1.7,1,PASS
+Table S6 paired matrix,22,83.0869347736175,83.1,1,PASS
+Table S6 paired matrix,23,0.73108298188973,0.7,1,PASS
+Table S6 paired matrix,24,3.787757318059268e-07,0.0,1,PASS
+Table S6 paired matrix,25,3.1776905031543254e-07,0.0,1,PASS
+Table S6 paired matrix,26,0.23042478653829002,0.2,1,PASS
+Table S6 paired matrix,27,0.005594625104030737,0.0,1,PASS
+Table S6 paired matrix,28,0.63824815340852,0.6,1,PASS
+Table S6 paired matrix,29,90.81539778105592,90.8,1,PASS
+Table S6 paired matrix,30,8.31033433612417,8.3,1,PASS
+Table S6 paired matrix,31,2.8349012687860975e-16,0.0,1,PASS
+Table S6 paired matrix,32,1.2990130384078526e-06,0.0,1,PASS
+Table S6 paired matrix,33,2.857114603514194e-05,0.0,1,PASS
+Table S6 paired matrix,34,3.231726208819574e-05,0.0,1,PASS
+Table S6 paired matrix,35,8.89429865390612,8.9,1,PASS
+Table S6 paired matrix,36,91.10563915867266,91.1,1,PASS
+Table S2 held-out advice columns,1,0.890362305092403,0.8904,4,PASS
+Table S2 held-out advice columns,2,0.9858918443818786,0.9859,4,PASS
+Table S2 held-out advice columns,3,1.0268758498448711,1.0269,4,PASS
+Table S2 held-out advice columns,4,0.8680840505128247,0.8681,4,PASS
+Table S2 held-out advice columns,5,0.9607025570187302,0.9607,4,PASS
+Table S2 held-out advice columns,6,1.0131291936455769,1.0131,4,PASS
+Table S2 held-out advice columns,7,0.8558996772830928,0.8559,4,PASS
+Table S2 held-out advice columns,8,0.961445591001182,0.9614,4,PASS
+Table S2 held-out advice columns,9,1.00617964117117,1.0062,4,PASS
+Section 5.1 label information,1,0.0,0.0,3,PASS
+Section 5.1 label information,2,0.0834593137371007,0.083,3,PASS
+Section 5.1 label information,3,0.137831236271549,0.138,3,PASS
+Main Table 2 support,1,1692.0,1692.0,0,PASS
+Main Table 2 support,2,7231.0,7231.0,0,PASS
+Main Table 2 support,3,1501.0,1501.0,0,PASS
+Main Table 2 support,4,6350.0,6350.0,0,PASS
+Main Table 2 support,5,1140.0,1140.0,0,PASS
+Main Table 2 support,6,4800.0,4800.0,0,PASS
+S4.2 sample sizes,1,113.0,113.0,0,PASS
+S4.2 sample sizes,2,14461.0,14461.0,0,PASS
+S4.2 sample sizes,3,79.0,79.0,0,PASS
+S4.2 sample sizes,4,12712.0,12712.0,0,PASS
+S4.2 sample sizes,5,31.0,31.0,0,PASS
+S4.2 sample sizes,6,9600.0,9600.0,0,PASS
+Main Table 2 paired change,1,12.075396825396824,12.1,1,PASS
+Main Table 2 paired change,2,3.232705387956665,3.2,1,PASS
+Main Table 2 paired change,3,17.06169804988623,17.1,1,PASS
+Main Table 2 paired change,4,3.7604913398249606,3.8,1,PASS
+Main Table 2 paired change,5,5.1254480286738335,5.1,1,PASS
+Main Table 2 paired change,6,3.1040957853738806,3.1,1,PASS
+S4.2 paired IDs,1,110.0,110.0,0,PASS
+S4.2 paired IDs,2,74.0,74.0,0,PASS
+S4.2 paired IDs,3,31.0,31.0,0,PASS
+Main Table 2 predictive losses,1,0.5586358166709056,0.55864,5,PASS
+Main Table 2 predictive losses,2,0.5526399878513414,0.55264,5,PASS
+Main Table 2 predictive losses,3,0.6150327919687019,0.61503,5,PASS
+Main Table 2 predictive losses,4,0.6119033856917321,0.6119,5,PASS
+Main Table 2 predictive losses,5,0.591618215795448,0.59162,5,PASS
+Main Table 2 predictive losses,6,0.5911488904587274,0.59115,5,PASS
+Main Table 2 reduction and SE,1,0.0059958288195643,0.006,5,PASS
+Main Table 2 reduction and SE,2,0.001924689243356,0.00192,5,PASS
+Main Table 2 reduction and SE,3,0.0031294062769695,0.00313,5,PASS
+Main Table 2 reduction and SE,4,0.0014776092970446,0.00148,5,PASS
+Main Table 2 reduction and SE,5,0.0004693253367209,0.00047,5,PASS
+Main Table 2 reduction and SE,6,0.0006633113907482,0.00066,5,PASS
+Figure 2B Mizell coefficient,1,-0.7135235819880508,-0.714,3,PASS
+Figure 2B Mizell coefficient,2,-0.0841573129203706,-0.084,3,PASS
+Table S4 sign gain SE,1,0.0091416384964649,0.00914,5,PASS
+Table S4 sign gain SE,2,0.0,0.0,5,PASS
+Table S4 sign gain SE,3,0.0011037776392009,0.0011,5,PASS
+Table S4 sign gain SE,4,0.0,0.0,5,PASS
+Table S4 sign gain SE,5,0.0037074790375691,0.00371,5,PASS
+Table S4 sign gain SE,6,0.0,0.0,5,PASS
+Table S4 sign gain SE,7,0.0016463235386713,0.00165,5,PASS
+Table S4 sign gain SE,8,0.0016463235386713,0.00165,5,PASS
+Table S4 sign gain SE,9,0.0018056832789222,0.00181,5,PASS
+Table S4 sign gain SE,10,0.0,0.0,5,PASS
+Table S4 sign gain SE,11,0.0009353387894999,0.00094,5,PASS
+Table S4 sign gain SE,12,0.0020160833215222,0.00202,5,PASS
+S5.1 rounded-price bounds,1,0.5059047347044592,0.506,3,PASS
+S5.1 rounded-price bounds,2,0.3788864335507901,0.379,3,PASS
+S5.1 rounded-price bounds,3,0.519103814042752,0.519,3,PASS
+S5.1 rounded-price bounds,4,0.3839976750891478,0.384,3,PASS
+Table S8 parameter recovery,1,2.0,2.0,3,PASS
+Table S8 parameter recovery,2,1.9903108388889763,1.99,3,PASS
+Table S8 parameter recovery,3,0.1103470226357018,0.11,3,PASS
+Table S8 parameter recovery,4,2.0,2.0,3,PASS
+Table S8 parameter recovery,5,1.9868912618981909,1.987,3,PASS
+Table S8 parameter recovery,6,0.078484222789419,0.078,3,PASS
+Table S8 parameter recovery,7,2.0,2.0,3,PASS
+Table S8 parameter recovery,8,1.977199448271764,1.977,3,PASS
+Table S8 parameter recovery,9,0.1156504492542888,0.116,3,PASS
+Table S8 parameter recovery,10,8.0,8.0,3,PASS
+Table S8 parameter recovery,11,8.015743322035489,8.016,3,PASS
+Table S8 parameter recovery,12,0.4566866602652416,0.457,3,PASS
+Table S8 parameter recovery,13,2.0,2.0,3,PASS
+Table S8 parameter recovery,14,1.98472635799774,1.985,3,PASS
+Table S8 parameter recovery,15,0.0981699339375196,0.098,3,PASS
+Table S8 parameter recovery,16,2.0,2.0,3,PASS
+Table S8 parameter recovery,17,2.002471143704474,2.002,3,PASS
+Table S8 parameter recovery,18,0.0788474947487128,0.079,3,PASS
+Table S8 parameter recovery,19,2.0,2.0,3,PASS
+Table S8 parameter recovery,20,1.9719510537452232,1.972,3,PASS
+Table S8 parameter recovery,21,0.0793391938804453,0.079,3,PASS
+Table S8 parameter recovery,22,2.0,2.0,3,PASS
+Table S8 parameter recovery,23,1.996008364308656,1.996,3,PASS
+Table S8 parameter recovery,24,0.0856232471260808,0.086,3,PASS
+Table S8 parameter recovery,25,20.0,20.0,3,PASS
+Table S8 parameter recovery,26,20.011725807108007,20.012,3,PASS
+Table S8 parameter recovery,27,2.1293379490173665,2.129,3,PASS
+Table S8 parameter recovery,28,2.0,2.0,3,PASS
+Table S8 parameter recovery,29,1.9965445990922743,1.997,3,PASS
+Table S8 parameter recovery,30,0.0828307567521138,0.083,3,PASS
+Table S7 route counts,1,60.0,60.0,0,PASS
+Table S7 route counts,2,0.0,0.0,0,PASS
+Table S7 route counts,3,0.0,0.0,0,PASS
+Table S7 route counts,4,0.0,0.0,0,PASS
+Table S7 route counts,5,0.0,0.0,0,PASS
+Table S7 route counts,6,0.0,0.0,0,PASS
+Table S7 route counts,7,0.0,0.0,0,PASS
+Table S7 route counts,8,60.0,60.0,0,PASS
+Table S7 route counts,9,0.0,0.0,0,PASS
+Table S7 route counts,10,0.0,0.0,0,PASS
+Table S7 route counts,11,0.0,0.0,0,PASS
+Table S7 route counts,12,0.0,0.0,0,PASS
+Table S7 route counts,13,0.0,0.0,0,PASS
+Table S7 route counts,14,0.0,0.0,0,PASS
+Table S7 route counts,15,14.0,14.0,0,PASS
+Table S7 route counts,16,46.0,46.0,0,PASS
+Table S7 route counts,17,0.0,0.0,0,PASS
+Table S7 route counts,18,0.0,0.0,0,PASS
+Table S7 route counts,19,0.0,0.0,0,PASS
+Table S7 route counts,20,0.0,0.0,0,PASS
+Table S7 route counts,21,1.0,1.0,0,PASS
+Table S7 route counts,22,0.0,0.0,0,PASS
+Table S7 route counts,23,59.0,59.0,0,PASS
+Table S7 route counts,24,0.0,0.0,0,PASS
+Table S7 route losses,1,0.6644535151029101,0.66445,5,PASS
+Table S7 route losses,2,0.674382649252226,0.67438,5,PASS
+Table S7 route losses,3,0.6644677481074707,0.66447,5,PASS
+Table S7 route losses,4,0.664473784390001,0.66447,5,PASS
+Table S7 route losses,5,0.665927086873745,0.66593,5,PASS
+Table S7 route losses,6,0.6644868288408705,0.66449,5,PASS
+Table S7 route losses,7,0.6654957786893868,0.6655,5,PASS
+Table S7 route losses,8,0.6559885765766204,0.65599,5,PASS
+Table S7 route losses,9,0.6560396777157519,0.65604,5,PASS
+Table S7 route losses,10,0.6563651504437829,0.65637,5,PASS
+Table S7 route losses,11,0.6613161607866214,0.66132,5,PASS
+Table S7 route losses,12,0.6600073220962589,0.66001,5,PASS
+Table S7 route losses,13,0.6668685714350414,0.66687,5,PASS
+Table S7 route losses,14,0.6448558696954481,0.64486,5,PASS
+Table S7 route losses,15,0.6424613231296618,0.64246,5,PASS
+Table S7 route losses,16,0.641829007997904,0.64183,5,PASS
+Table S7 route losses,17,0.6593004032446175,0.6593,5,PASS
+Table S7 route losses,18,0.6520701187042164,0.65207,5,PASS
+Table S7 route losses,19,0.6643865554883046,0.66439,5,PASS
+Table S7 route losses,20,0.6693021167646271,0.6693,5,PASS
+Table S7 route losses,21,0.6636669036220149,0.66367,5,PASS
+Table S7 route losses,22,0.6636468039841424,0.66365,5,PASS
+Table S7 route losses,23,0.6632004962540875,0.6632,5,PASS
+Table S7 route losses,24,0.6632062793397872,0.66321,5,PASS
+Table S7 consumer counts,1,48.0,48.0,0,PASS
+Table S7 consumer counts,2,0.0,0.0,0,PASS
+Table S7 consumer counts,3,0.0,0.0,0,PASS
+Table S7 consumer counts,4,0.0,0.0,0,PASS
+Table S7 consumer counts,5,12.0,12.0,0,PASS
+Table S7 consumer counts,6,0.0,0.0,0,PASS
+Table S7 consumer counts,7,0.0,0.0,0,PASS
+Table S7 consumer counts,8,60.0,60.0,0,PASS
+Table S7 consumer counts,9,0.0,0.0,0,PASS
+Table S7 consumer counts,10,0.0,0.0,0,PASS
+Table S7 consumer counts,11,0.0,0.0,0,PASS
+Table S7 consumer counts,12,0.0,0.0,0,PASS
+Table S7 consumer counts,13,0.0,0.0,0,PASS
+Table S7 consumer counts,14,31.0,31.0,0,PASS
+Table S7 consumer counts,15,2.0,2.0,0,PASS
+Table S7 consumer counts,16,27.0,27.0,0,PASS
+Table S7 consumer counts,17,0.0,0.0,0,PASS
+Table S7 consumer counts,18,0.0,0.0,0,PASS
+Table S7 consumer counts,19,11.0,11.0,0,PASS
+Table S7 consumer counts,20,0.0,0.0,0,PASS
+Table S7 consumer counts,21,0.0,0.0,0,PASS
+Table S7 consumer counts,22,0.0,0.0,0,PASS
+Table S7 consumer counts,23,49.0,49.0,0,PASS
+Table S7 consumer counts,24,0.0,0.0,0,PASS
+Table S7 consumer losses,1,0.6649895140802717,0.66499,5,PASS
+Table S7 consumer losses,2,0.6662355653157335,0.66624,5,PASS
+Table S7 consumer losses,3,0.6650038344009039,0.665,5,PASS
+Table S7 consumer losses,4,0.6649906659277748,0.66499,5,PASS
+Table S7 consumer losses,5,0.6650458568933113,0.66505,5,PASS
+Table S7 consumer losses,6,0.6650049678922723,0.665,5,PASS
+Table S7 consumer losses,7,0.6646258818532673,0.66463,5,PASS
+Table S7 consumer losses,8,0.6636237390619593,0.66362,5,PASS
+Table S7 consumer losses,9,0.6636480804342837,0.66365,5,PASS
+Table S7 consumer losses,10,0.6637957442953637,0.6638,5,PASS
+Table S7 consumer losses,11,0.66442327764819,0.66442,5,PASS
+Table S7 consumer losses,12,0.6642429985752828,0.66424,5,PASS
+Table S7 consumer losses,13,0.664043841316491,0.66404,5,PASS
+Table S7 consumer losses,14,0.6632153439731969,0.66322,5,PASS
+Table S7 consumer losses,15,0.663446182650585,0.66345,5,PASS
+Table S7 consumer losses,16,0.6631918987170988,0.66319,5,PASS
+Table S7 consumer losses,17,0.663857070804981,0.66386,5,PASS
+Table S7 consumer losses,18,0.6637281853860074,0.66373,5,PASS
+Table S7 consumer losses,19,0.6649995281953179,0.665,5,PASS
+Table S7 consumer losses,20,0.6660021670982418,0.666,5,PASS
+Table S7 consumer losses,21,0.6650272030976566,0.66503,5,PASS
+Table S7 consumer losses,22,0.6650054909453179,0.66501,5,PASS
+Table S7 consumer losses,23,0.6649731256837244,0.66497,5,PASS
+Table S7 consumer losses,24,0.6649841205276562,0.66498,5,PASS
+Table S9 parameters,1,1.0,1.0,0,PASS
+Table S9 parameters,2,2.0,2.0,0,PASS
+Table S9 parameters,3,4.0,4.0,0,PASS
+Table S9 BIC,1,501.2719960875776,501.27,2,PASS
+Table S9 BIC,2,347.7761994603962,347.78,2,PASS
+Table S9 BIC,3,359.6326921146728,359.63,2,PASS
+Table S9 scores,1,0.6181405212654525,0.61814,5,PASS
+Table S9 scores,2,0.6191006644255871,0.6191,5,PASS
+Table S9 scores,3,0.0,0.0,5,PASS
+Table S9 scores,4,0.5,0.5,5,PASS
+Table S9 scores,5,0.3970263999330251,0.39703,5,PASS
+Table S9 scores,6,0.4197415879577252,0.41974,5,PASS
+Table S9 scores,7,0.1993590764678618,0.19936,5,PASS
+Table S9 scores,8,0.5983796436581907,0.59838,5,PASS
+Table S9 scores,9,0.3970885369932012,0.39709,5,PASS
+Table S9 scores,10,0.4195835424078011,0.41958,5,PASS
+Table S9 scores,11,0.1995171220177859,0.19952,5,PASS
+Table S9 scores,12,0.5984556047654938,0.59846,5,PASS

@@ -1,0 +1,4 @@
+Group route constants by,Prescriptive,Mixed,Augmented,Mean loss,MAE (pp)
+No grouping,0.8904,0.9859,1.0269,0.9677,8.63
+Forecast method,0.8681,0.9607,1.0131,0.9473,6.83
+Accuracy level,0.8559,0.9614,1.0062,0.9412,6.41

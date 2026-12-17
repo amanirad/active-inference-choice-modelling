@@ -1,0 +1,5 @@
+Controls,No bonus,Means,Better arm,SD,Untried
+Intercept and d,0.39791,0.39046,0.39073,0.38951,0.37932
+Add previous choice R,0.39845,0.38842,0.38864,0.38734,0.37667
+Add d/sqrt U,0.37145,0.37150,0.37094,0.37118,0.36681
+Add R 1{t=2},0.34119,0.34119,0.34119,0.34119,0.34119

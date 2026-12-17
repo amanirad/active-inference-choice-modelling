@@ -1,0 +1,27 @@
+{
+  "audit": "Full raw-data re-estimation, split execution",
+  "result": "PASS",
+  "serial_invocation": "Stopped after non-recovery choice analyses because independent recovery and Horizon runs completed; the serial run is not itself a completed run.",
+  "components": {
+    "integrated_nonparticipant_and_choice_except_recovery": "PASS",
+    "parallel_recovery_all_5_generators_1000_each": "PASS",
+    "parallel_horizon_all_5_scripts": "PASS",
+    "fresh_artwork": "PASS",
+    "reported_values": "PASS",
+    "all_core_csv_comparison": "PASS"
+  },
+  "raw_exact": 5,
+  "r1_fresh_exact": 62,
+  "integrated_fresh_exact": 90,
+  "bundled_input_exact": 4,
+  "reported_value_checks_pass": 396,
+  "artwork_exact": 4,
+  "environment": {
+    "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "pandas": "2.2.3",
+    "matplotlib": "3.10.8",
+    "mpmath": "1.3.0"
+  }
+}

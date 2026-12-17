@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "Please cite this manuscript when using the materials."
+title: "Active inference as a generative choice kernel: what can the price of information identify?"
+type: software
+authors:
+  - family-names: "Amani Rad"
+    given-names: Jamal
+  - family-names: Hancock
+    given-names: Thomas O.
+  - family-names: Hess
+    given-names: Stephane
+preferred-citation:
+  type: manuscript
+  title: "Active inference as a generative choice kernel: what can the price of information identify?"
+  authors:
+    - family-names: "Amani Rad"
+      given-names: Jamal
+    - family-names: Hancock
+      given-names: Thomas O.
+    - family-names: Hess
+      given-names: Stephane
+  year: 2026
+  journal: "Journal of Choice Modelling"

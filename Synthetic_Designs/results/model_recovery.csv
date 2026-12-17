@@ -1,0 +1,49 @@
+domain,generator,selected_model,count,replicates
+route,EU,EU,60,60
+route,EU,IG unit,0,60
+route,EU,IG free,0,60
+route,EU,Variance bonus,0,60
+route,EU,VOI unit,0,60
+route,EU,VOI free,0,60
+route,IG unit,EU,0,60
+route,IG unit,IG unit,60,60
+route,IG unit,IG free,0,60
+route,IG unit,Variance bonus,0,60
+route,IG unit,VOI unit,0,60
+route,IG unit,VOI free,0,60
+route,Variance bonus,EU,0,60
+route,Variance bonus,IG unit,0,60
+route,Variance bonus,IG free,14,60
+route,Variance bonus,Variance bonus,46,60
+route,Variance bonus,VOI unit,0,60
+route,Variance bonus,VOI free,0,60
+route,VOI unit,EU,0,60
+route,VOI unit,IG unit,0,60
+route,VOI unit,IG free,1,60
+route,VOI unit,Variance bonus,0,60
+route,VOI unit,VOI unit,59,60
+route,VOI unit,VOI free,0,60
+consumer,EU,EU,48,60
+consumer,EU,IG unit,0,60
+consumer,EU,IG free,0,60
+consumer,EU,Variance bonus,0,60
+consumer,EU,VOI unit,12,60
+consumer,EU,VOI free,0,60
+consumer,IG unit,EU,0,60
+consumer,IG unit,IG unit,60,60
+consumer,IG unit,IG free,0,60
+consumer,IG unit,Variance bonus,0,60
+consumer,IG unit,VOI unit,0,60
+consumer,IG unit,VOI free,0,60
+consumer,Variance bonus,EU,0,60
+consumer,Variance bonus,IG unit,31,60
+consumer,Variance bonus,IG free,2,60
+consumer,Variance bonus,Variance bonus,27,60
+consumer,Variance bonus,VOI unit,0,60
+consumer,Variance bonus,VOI free,0,60
+consumer,VOI unit,EU,11,60
+consumer,VOI unit,IG unit,0,60
+consumer,VOI unit,IG free,0,60
+consumer,VOI unit,Variance bonus,0,60
+consumer,VOI unit,VOI unit,49,60
+consumer,VOI unit,VOI free,0,60

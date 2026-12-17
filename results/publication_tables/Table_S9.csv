@@ -1,0 +1,4 @@
+Representation,Parameters,BIC,Test loss,A,I,P(A)
+Pooled,1,501.27,.61814,.61910,.00000,.50000
+Relevant state,2,347.78,.39703,.41974,.19936,.59838
+State and context,4,359.63,.39709,.41958,.19952,.59846
